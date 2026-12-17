@@ -1,6 +1,6 @@
 # 📦 CRUD App (React)
 
-![CI](https://github.com/saadsiddiqui00/-CRUD-App-React-/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/saadsiddiqui00/crud-app-react/actions/workflows/ci.yml/badge.svg)
 
 A React app to manage a list of items with full CRUD operations (Create, Read, Update, Delete).
 The app is covered by automated tests that run on every push with GitHub Actions.
